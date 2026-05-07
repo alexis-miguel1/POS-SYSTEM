@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+ul {
+    list-style-type: disc;
+    margin-bottom: 20px;
+}
+
+.action-btn {
+    padding: 10px 15px;
+    font-size: 16px;
+    background-color: #efefef;
+    border: 1px solid #767676;
+    cursor: pointer;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.order-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+select, input[type="number"] {
+    width: 200px;
+    padding: 5px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+}
+
+.payment-section {
+    margin-top: 30px;
+    border-top: 1px solid #000;
+    padding-top: 10px;
+}
+
+#total-val {
+    font-weight: bold;
+}
